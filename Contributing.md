@@ -1,0 +1,3 @@
+To contribute to this project, you will want a few things. First, Visual Studio. Visual Studio is the IDE I use for all my projects, and this repository was made using a Visual Studio project file. Using Visual Studio will make contributing a heck of a lot easier. The next thing you will need is Python 3.7. You will also want Git Bash and lastly you will need some sort of knowledge in Python development.
+
+To get started, fork and clone this repository into Visual Studio. Next you'll add your code to the project, then commit and push changes to your fork. Lastly open a pull request to pull changes from your fork into the master branch.
