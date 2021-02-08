@@ -1,1 +1,0 @@
-Creating new maps will require some Python knowledge, as maps are python scripts that run to create the game space. More info on how to code maps will be added once that part is implemented

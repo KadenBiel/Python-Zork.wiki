@@ -1,0 +1,1 @@
+Creating new maps will require some Python knowledge, as maps are class objects that are used to setup the PyZork game space. You can see an empty map (here)[https://linkNotFound.nl]
